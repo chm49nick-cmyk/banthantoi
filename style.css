@@ -1,0 +1,433 @@
+html{
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: azure;
+   margin: 0;
+   padding: 0;
+}
+/* start menu*/
+nav{
+    background-color: #29f900;
+    text-align: center
+    margin:0;
+    padding:0;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    padding: 25px 0;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 29px;
+    font-weight: bolder;
+}
+nav ul li a:hover {
+    background-color: #e85f39;
+    border-radius: 5px;
+    padding: 30px 10px;
+    color: #fff;
+}
+/* end menu */
+#about_me{
+   background-color: aqua;
+   border-radius: 5px;
+   box-shadow: 0 0 10px rgba(231,240,71,0.1);
+   text-align: center;
+}
+
+#about_me h1{
+   color: #fe0000;
+   font-size: 60px;
+   margin-top: 0%;
+   animation: changeColor 1s infinite;
+}
+#about_me img{
+   width: 300px;
+   height: 300px;
+   border-radius: 500px;
+   margin: 20px 0;
+}
+#about_me img:hover{
+   transform: scale(1.1);
+   transition: transform 0.5s;
+   box-shadow: red 0px 10px 10pxz;
+}
+#about_me p{
+   color:aliceblue;
+   font-size: 30px;
+   margin: 0 20px 20px 20px;
+   line-height: 1.6;
+}
+
+@keyframes changeColor  {
+    0% { color: #ff0000;}      
+    25% { color: #00ff00;}
+    50% { color: #0000ff;} 
+    75% { color: #ffff00;}
+    100% { color: #ff00ff;}
+}
+/*END css of about me */
+
+
+/*Start css of my city*/
+#my-city{
+    background: url(filehinhanh/Image20260124102957.jpg) no-repeat center center/cover;
+    color: #ffffff;
+    padding: 20px; 
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    text-align: center;
+}
+#my-city h2 {
+    font-size: 50px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px #e7ac54;
+}
+#my-city p {
+    font-size: 25px;
+    line-height: 1.6;
+    text-shadow: 1px 1px 2px #e7ac54;
+}
+
+/*End css of my ciy*/
+
+
+/* Start CSS of My Interests */
+#my-interest {
+    background-color: #42bcd2;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(231, 240, 71, 0.1);
+    text-align: center;
+    margin-top: 20px;
+}
+#my-interest span {
+    background-color: #e7ac54;
+    color: #62d248;
+    font-size: 60px;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+.filehinhanh {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+.filehinhanh img {
+    width: 18%;
+    height: auto;
+}
+.filehinhanh img:hover {
+    transform: translateY(10px);
+    transition: transform 0.5s;
+    box-shadow: #ff0000 0px 10px 10px;
+}
+#my-interest h3 {
+    color: #ffffff;
+    font-size: 35px;
+}
+#my-interest p {
+    color: #ffffff;
+    font-size: 25px;
+}
+/* End CSS of My Interests */
+/* Start CSS of My Projects */
+#my-projects {
+    background: linear-gradient(to right, #90e99d, #08e229);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(231, 240, 71, 0.1);
+    text-align: center;
+    margin-top: 20px;
+}
+#my-projects span{
+    background-color: #e85f39;
+    color: #62d248;
+    font-size: 60px;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+#my-projects h3 {
+    color: #ffffff;
+    font-size: 35px;
+    margin-top: 20px;
+}
+.rows{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+.rows img {
+    width: 100%;
+    border-radius: 5px;
+    display: block;
+}
+.row {
+    position: relative;
+    width: 300px; /* nên cố định chiều rộng */
+    overflow: hidden;  /* tránh tràn */
+}
+.description {
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 90%;
+    height: 100%;
+    background: rgba(243, 229, 229, 0.6); /* nền mờ */
+    color: rgb(235, 72, 54);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: 0.3s ease;
+    border-radius: 5px;
+}
+.row:hover .description {
+    opacity: 1;
+}
+
+/*--- Css my-teams ---*/
+#my-teams {
+  background: linear-gradient(10deg, #efb8b8, #a4f2d8, #60e360);
+  border-radius: 10px;
+  text-align: center;
+}
+#my-teams h2 {
+  font-size: 50px;
+  color: #cdf030;
+  box-shadow: 0 0 10px 5px #e85f39;
+  font-weight: bold;
+  font-family: "Dancing Script", serif;
+  padding-top: 20px;
+}
+table {
+  width: 95%;
+  margin: auto;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-family: "Dancing Script", serif;
+  font-size: 25px;
+}
+th {
+  background-color: #4CAF50;
+  color: white;
+  text-transform: uppercase;
+  font-family: "Dancing Script", serif;
+  font-weight: bolder;
+  font-size: 25px;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+td.group {
+  background-color: #efebc2;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+td {
+  text-align: center;
+}
+/*end*/
+/*start*/
+#comment {
+    background-color:linear-gradient(to right, #42bcd2, #0000ff);
+    border-radius: 20px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+#comment h2 {
+    font-size: 40px;
+    color: #e7ac54;
+    font-weight: bold;
+}
+#comment p {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    margin-bottom: 10px;
+}
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 8px rgba(79,172,254,0.5);
+}
+/* Button */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: #ff5722;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-submit:hover {
+    background: #e64a19;
+    transform: scale(1.05);
+}
+/*end*/
+#contact {
+  background: linear-gradient(10deg, #f3cf59, #e8cca6, #f1f362);
+  border-radius: 10px;
+  text-align: center;
+  /* Ngăn hình chạy ra ngoài   */
+  overflow: hidden;
+  margin-bottom: 5px;
+  margin-top: 20px;
+}
+#contact h1 {
+  font-size: 50px;
+  color: #3305d6;
+  font-weight: bold;
+  font-family: "Dancing Script", serif;
+  padding-top: 20px;
+}
+.marquee {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: nowrap;
+  padding: 25px 0;
+  animation: chay_hinh 30s linear infinite;
+}
+.marquee img {
+  width: 100%;
+  height: 100%;
+}
+@keyframes chay_hinh {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+#contact:hover .marquee {
+  animation-play-state: paused;
+}
+
+
+
+footer{
+    background: linear-gradient(10deg, #595cf3, #3d94ec, #13cdf3);
+    min-height: 250px;
+    text-align: center;
+    position:relative;
+}
+
+.rows{
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+}
+
+.rows div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+/*--start cua chan trang--*/
+.rows div a{
+    text-decoration: none;/*--- bo dau gach chan lien ket ---*/
+    color: #ece9e9;
+    font-size: 25px;
+    padding-bottom: 0.3s;
+}
+
+.rows div a:hover{
+    color: #00ff00;
+    font-size: xx-large;
+}
+
+footer hr {
+    width: 50%;
+    border: 1px solid #ffffff;
+    margin-bottom: 10px;
+    margin-left: 25%;
+}
+
+footer p {
+    color: #fff;
+    font-size: 25px;
+}
+
+.custom-shape-divider-top-1770436746 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-top-1770436746 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 20px;
+}
+
+.custom-shape-divider-top-1770436746 .shape-fill {
+    fill: #FFFFFF;
+}
+/*----CSS of RESPONSIVE  CSS Media Querries------*/
+/*----Kích thước của Mobile------*/
+@media screen and (max-width: 768px) {
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
